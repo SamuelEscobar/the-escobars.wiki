@@ -16,25 +16,25 @@ For the quest “Fat Goblin” We require the following:
 
 •	Encounter 1
 
-o	4 Hero Sheets and four sets of Class Cards.
-o	X number of Overlord cards (Same as amount of hero’s in play)
-o	Goblin Archers
-o	4 Red Objective tokens (4 Bundle of Crops)
-o	1 Search token
-o	Search token deck
+* 	4 Hero Sheets and four sets of Class Cards.
+* 	X number of Overlord cards (Same as amount of hero’s in play)
+* 	Goblin Archers
+* 	4 Red Objective tokens (4 Bundle of Crops)
+* 	1 Search token
+* 	Search token deck
 
 •	Encounter 2
 
-o	4 Hero Sheets and four sets of Class Cards.
-o	X number of Overlord cards (Same as amount of hero’s in play)
-o	Splig (Lieutenant)
-o	Goblin Archers
-o	Cave Spiders
-o	1 Open Group? (what is this)
-o	3 Red Objective tokens (Prisoners)
-o	1 Blue Objective tokens (Frederick)
-o	1 Search token
-o	Search token deck
+* 	4 Hero Sheets and four sets of Class Cards.
+* 	X number of Overlord cards (Same as amount of hero’s in play)
+* 	Splig (Lieutenant)
+* 	Goblin Archers
+* 	Cave Spiders
+* 	1 Open Group? (what is this)
+* 	3 Red Objective tokens (Prisoners)
+* 	1 Blue Objective tokens (Frederick)
+* 	1 Search token
+* 	Search token deck
 
 Need to work out which dice we need. (Play the quest in week 2)
 
